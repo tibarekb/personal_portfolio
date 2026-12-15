@@ -1,265 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tibarek Berassu — data engineering, applied AI research and software engineering portfolio.">
+<meta name="theme-color" content="#10283d">
+<title>Tibarek Berassu | Data Engineering & Applied AI</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mediaqueries.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <nav id ="desktop-nav"> 
-        <div class="logo">
-            Tibarek Berassu
-        </div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contacts">Contacts</a></li>
-            </ul>
-        </div>
-    </nav> 
-
-    <nav id = "hamburger-nav">
-        <div class = "logo">Tibarek Berassu</div>
-        <div class = "hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
-        <div class="menu-links">
-            <li><a href="#about" onclick="toggleMenu()">About</a></li>
-            <li><a href="#experience" onclick="toggleMenu()">Exeprience</a></li>
-            <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-            <li><a href="#contacts" onclick="toggleMenu()">Contacts</a></li>
-        </div>
-        </div>
-    </nav>
-<section id="profile">
-    <div class="section__pic-container">
-        <img src="./assets/profile-pic.jpg" class="profile-pic" alt="Tibarek Mesfin profile Picture">
-    </div>
-    <div class="section__text">
-        <p class="section__text__p1"> Hello, I'm</p>
-        <h1 class="title">Tibarek Berassu</h1>
-        <p class="section__text__p2">Software Engineer</p>
-        <div class="btn-container">
-            <button class="btn btn-color-2" onClick="window.open('./assets/assets/Tibarek Mesfin Berassu Data Engineer.pdf')">
-                Download CV </button>
-            <button class="btn btn-color-1" onClick="location.href = './ #contacts'"> Contact Info </button>
-        </div>
-
-        <div id="socials-container">
-            <img src="./assets/linkedin.png" alt=" My Linkedin Profile" class="icon"
-                onclick="location.href = 'https://www.linkedin.com/in/tibarek-berassu-309508222/'" />
-
-            <img src="./assets/github.png" alt=" My Github Profile" class="icon"
-                onclick="location.href = 'https://github.com/tibarekb'" />
-        </div>
-
-    </div>
-
-</section>
-<section id="about">
-    <p class="section__text__p1"> Get To Know More</p>
-    <h1 class="title">About Me</h1>
-    <div class="section-container">
-        <!-- <div class="section__pic-container">
-             <img src="./assets/profile-pic.jpg" alt="profile Picture" class="about-pic" /> -->
-        <!-- </div> -->
-        <div class="about-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <img src="./assets/experience.png" alt="experience icon" class="icon">
-                    <h2>Exeprience</h2>
-                    <p>1+ year <br> Data Engineering </p>
-                </div>
-                <div class="details-container">
-                    <img src="./assets/education.png" alt="Education icon" class="icon">
-                    <h2>Education</h2>
-                    <p>B.Sc. Bachelors Degree <br> Software Engineering </p>
-                </div>
-            </div>
-            <div class="text-container">
-                <p>As a dedicated Data Engineer, I specialize in designing, developing, and maintaining robust data
-                    architectures to empower organizations with insightful analytics. With a keen eye for detail and a
-                    passion for optimizing data workflows, I leverage my expertise in ETL processes, data modeling, and
-                    database management to ensure seamless data integration.</p>
-            </div>
-        </div>
-    </div>
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
-    
-    </section>
-    
-    <section id="experience">
-        <p class="section__text__p1">Explore My</p>
-        <h1 class="title">Experience</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <h2 class="experience-sub-title"> Data Engineering </h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>ETL</h3>
-                                <p>Exprerienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>MLOPs</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Data Warehousing</h3>
-                                <p>Exprerienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Data Quality Assurance</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Cloud Platforms </h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Spark</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title"> Backend Development </h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>PostgreSQL</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Django</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Python</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="assets/checkmark.png" alt="experience-icon" class="icon">
-                            <div>
-                                <h3>Git</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-
-                </div>
-                </div>
-                </div>
-                </div>
-                <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'">
-</section>
-
-<section id="projects">
-    <p class="section__text__p1">
-        Browse My Recent
-    </p>
-    <h1 class="title">
-        Projects
-    </h1>
-    <div class="experience-details-container">
-        <div class="about-containers">
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/Project1.png" alt="Project 1" class="project-img">
-                    <h2 class="experience-sub-title project-title">Data Warehousing</h2>
-                    <div class="btn-container">
-                        <button class="btn btn-color-2  project-btn"
-                            onclick="location.href='https://github.com/tibarekb/data-warehouse'">Github</button>
-                        <!-- <button class="btn btn-color-2  project-btn" onclick="location.href='https://github.com'">Live
-                            Demo</button> -->
-                    </div>
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/Project 2.png" alt="Project 2" class="project-img">
-                    <h2 class="experience-sub-title project-title">Pharmacetual Sales Prediction</h2>
-                    <div class="btn-container">
-                        <button class="btn btn-color-2  project-btn"
-                            onclick="location.href='https://github.com'">Github</button>
-                        <!-- <button class="btn btn-color-2  project-btn" onclick="location.href='https://github.com'">Live
-                            Demo</button> -->
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </div>
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contacts'">
-
-</section>
-
-<section id="contacts">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-    <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-            <img src="./assets/email.png" alt="email icon" class="icon contact" />
-            <p><a href="mailto:berassut@gmail.com">berassut@gmail.com</a></p>
-
-        </div>
-
-        <div class="contact-info-container">
-            <img src="./assets/linkedin.png" alt="Linkedin icon" class="icon contact" />
-            <p><a href="https://www.linkedin.com/in/tibarek-berassu-309508222/">Linkedin</a></p>
-
-        </div>
-    </div>
-
-</section>
-
-<footer>
-    <nav>
-        <div class="nav-links-container">
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contacts">Contacts</a></li>
-            </ul>
-        </div>
-    </nav>
-    <p>Copyright &#169; 2023 Tibarek Berassu. All Rights Reserved </p>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="#home"><span class="mark">TB</span><span>Tibarek Berassu</span></a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contacts">Contact</a></nav>
+<a class="button small outline header-cv" href="assets/Tibarek%20Mesfin%20Berassu%20Data%20Engineer.pdf" download>Download CV</a>
+</div></header>
+<main id="main">
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><p class="eyebrow light"><span class="status-dot"></span> DATA · AI · SOFTWARE</p>
+<h1>Tibarek<br>Berassu<span class="accent">.</span></h1>
+<p class="hero-role">Data Engineer &amp; Applied AI Researcher</p>
+<p class="hero-copy">I build reliable data systems and explore how machine learning can solve meaningful real-world problems, with an interest in healthcare and education.</p>
+<div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button ghost" href="assets/Tibarek%20Mesfin%20Berassu%20Data%20Engineer.pdf" download>Download CV</a></div>
+<div class="socials"><a href="https://github.com/tibarekb">GitHub ↗</a><a href="https://www.linkedin.com/in/tibarek-berassu-309508222/">LinkedIn ↗</a><a href="mailto:berassut@gmail.com">Email ↗</a></div>
+</div><div class="portrait-panel"><div class="portrait"><span aria-hidden="true">TB</span><img src="assets/profile-pic.jpg" alt="Portrait of Tibarek Berassu"></div><div class="portrait-caption"><span>ENGINEERING WITH PURPOSE</span><strong>Data to decisions.</strong></div></div>
+</div></section>
+<section class="focus-band"><div class="wrap focus-grid"><div><span>01 / ENGINEERING</span><strong>Reliable data systems</strong></div><div><span>02 / INTELLIGENCE</span><strong>Applied machine learning</strong></div><div><span>03 / IMPACT</span><strong>Human-centered technology</strong></div></div></section>
+<section id="about" class="section"><div class="wrap about-grid"><div><p class="eyebrow">01 / ABOUT ME</p><h2>Building technology<br>that makes a difference.</h2><p class="lead">I am a software engineering graduate with experience in data engineering and an interest in applied AI. My work combines data processing, analytical thinking and software development to turn complex information into useful solutions.</p><p>I am particularly interested in building practical systems that work within real-world constraints, from dependable data pipelines to accessible machine learning applications.</p></div><aside class="panel"><p class="eyebrow">BACKGROUND</p><h3>Software engineering</h3><p>Bachelor's degree in Software Engineering</p><hr><h3>Data engineering</h3><p>ETL, data modelling, data quality and analytics workflows</p><hr><h3>Research interests</h3><p>Applied AI, low-resource healthcare and technology for education</p></aside></div></section>
+<section id="expertise" class="section tinted"><div class="wrap"><p class="eyebrow">02 / TECHNICAL EXPERTISE</p><h2>What I work with.</h2><p class="intro">A combination of engineering fundamentals, analytical methods and practical development tools.</p><div class="cards three">
+<article class="panel skill"><span class="num">01</span><h3>Data Engineering</h3><p>Building structured, reliable workflows for collecting, transforming and analysing data.</p><ul class="tags"><li>Python</li><li>ETL</li><li>SQL</li><li>PostgreSQL</li><li>Apache Spark</li><li>Data warehousing</li><li>Data quality</li></ul></article>
+<article class="panel skill"><span class="num">02</span><h3>Machine Learning &amp; AI</h3><p>Exploring predictive models, data preparation, evaluation and efficient AI applications.</p><ul class="tags"><li>Machine learning</li><li>Model evaluation</li><li>Feature engineering</li><li>MLOps</li></ul></article>
+<article class="panel skill"><span class="num">03</span><h3>Software Engineering</h3><p>Designing maintainable applications and connecting software with reliable data services.</p><ul class="tags"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Cloud platforms</li></ul></article>
+</div></div></section>
+<section id="projects" class="section"><div class="wrap"><p class="eyebrow">03 / SELECTED WORK</p><div class="section-heading"><h2>Projects &amp; explorations.</h2><a class="text-link" href="https://github.com/tibarekb">Visit my GitHub ↗</a></div><p class="intro">Selected portfolio projects and academic research explorations.</p>
+<div class="filters" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="data" aria-pressed="false">Data engineering</button><button type="button" data-filter="ml" aria-pressed="false">Machine learning</button><button type="button" data-filter="research" aria-pressed="false">Research</button><button type="button" data-filter="software" aria-pressed="false">Software</button></div><p class="sr-only" id="filter-status" aria-live="polite"></p>
+<div class="cards two" id="project-grid">
+<article class="project panel" data-category="data"><div class="project-visual warehouse"><svg viewBox="0 0 360 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="18" y="38" width="76" height="54" rx="8"/><path d="M94 65H141M219 65H266M132 56l9 9-9 9M257 56l9 9-9 9"/><rect x="141" y="38" width="78" height="54" rx="8"/><ellipse cx="304" cy="47" rx="38" ry="14"/><path d="M266 47v39c0 19 76 19 76 0V47M266 66c0 19 76 19 76 0"/></g><g fill="currentColor" font-size="12" text-anchor="middle"><text x="56" y="69">SOURCE</text><text x="180" y="69">ETL</text></g></svg><span>DATA ARCHITECTURE</span></div><div class="project-body"><p class="eyebrow">DATA ENGINEERING</p><h3>Data Warehousing</h3><p>A data engineering project focused on organizing and transforming source data into a structured analytical warehouse.</p><ul class="tags"><li>ETL</li><li>Data modelling</li><li>Warehousing</li></ul></div></article>
+<article class="project panel" data-category="ml"><div class="project-visual prediction"><svg viewBox="0 0 360 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path opacity=".35" d="M24 15v98h312M24 43h312M24 76h312"/><path d="M24 92L65 73 106 83 147 49 188 61 229 35 270 48"/><path stroke-dasharray="5 5" d="M270 48L303 28 336 17"/></g><g fill="currentColor"><circle cx="24" cy="92" r="4"/><circle cx="147" cy="49" r="4"/><circle cx="270" cy="48" r="4"/></g></svg><span>PREDICTIVE ANALYTICS</span></div><div class="project-body"><p class="eyebrow">MACHINE LEARNING</p><h3>Pharmaceutical Sales Prediction</h3><p>A predictive analytics project exploring sales data and modelling approaches to support demand forecasting.</p><ul class="tags"><li>Data analysis</li><li>Forecasting</li><li>Machine learning</li></ul></div></article>
+<article class="project panel" data-category="ml research"><div class="project-visual audio"><svg viewBox="0 0 360 130" aria-hidden="true"><path d="M15 65h330" stroke="currentColor" opacity=".25"/><path d="M15 65l9-4 9 12 9-18 9 24 9-38 9 50 9-68 9 78 9-46 9 26 9-10 9 3 9-21 9 45 9-67 9 82 9-69 9 40 9-20 9 13 9-7 9 3 9-9 9 20 9-28 9 35 9-42 9 46 9-28 9 15 9-8 9 4 9-2 9 0 9 1 9-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>HEALTH AUDIO AI</span></div><div class="project-body"><p class="eyebrow">ACADEMIC RESEARCH · PROTOTYPE</p><h3>AI for Tuberculosis Screening</h3><p>Exploring cough-audio machine learning for low-cost screening, with attention to model performance, evaluation and device constraints.</p><ul class="tags"><li>Audio signals</li><li>Applied ML</li><li>Edge AI</li></ul></div></article>
+<article class="project panel" data-category="research"><div class="project-visual ecg"><svg viewBox="0 0 360 130" aria-hidden="true"><path d="M15 65h330" stroke="currentColor" opacity=".25"/><path d="M15 65h34l8-10 12 10h18l7 14 12-57 14 78 10-35h31l15-10 12 10h25l8-10 12 10h18l7 14 12-57 14 78 10-35h51" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg><span>CLINICAL SIGNALS</span></div><div class="project-body"><p class="eyebrow">RESEARCH EXPLORATION</p><h3>AI-Assisted ECG Interpretation</h3><p>Exploring accessible approaches to ECG interpretation and decision support in resource-constrained healthcare settings.</p><ul class="tags"><li>ECG</li><li>Healthcare AI</li><li>Decision support</li></ul></div></article>
+<article class="project panel" data-category="software"><div class="project-visual software"><svg viewBox="0 0 360 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="54" y="17" width="252" height="96" rx="9"/><path d="M54 38h252M147 56l-19 19 19 19M213 56l19 19-19 19M191 53l-22 44"/><circle cx="68" cy="28" r="2"/><circle cx="78" cy="28" r="2"/><circle cx="88" cy="28" r="2"/></g></svg><span>WEB DEVELOPMENT</span></div><div class="project-body"><p class="eyebrow">SOFTWARE ENGINEERING</p><h3>Personal Portfolio</h3><p>A responsive, accessible static website showcasing my work and technical interests, built without a backend.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul><a class="text-link" href="https://github.com/tibarekb/personal_portfolio">View source ↗</a></div></article>
+</div></div></section>
+<section id="research" class="section tinted"><div class="wrap about-grid"><div><p class="eyebrow">04 / RESEARCH INTERESTS</p><h2>Applied AI for<br>real-world impact.</h2><p class="lead">My research interests focus on how data-driven approaches can be made useful, accessible and reliable in environments with limited resources.</p><p>I am interested in health-related machine learning, efficient inference on everyday devices and evaluating models against practical requirements rather than accuracy alone.</p></div><div class="panel research-list"><h3>Areas of interest</h3><div><span>01</span><p><strong>AI for healthcare</strong><br>Accessible screening and decision support</p></div><div><span>02</span><p><strong>Efficient machine learning</strong><br>Resource-aware modelling and deployment</p></div><div><span>03</span><p><strong>Data for social impact</strong><br>Practical applications in education and public services</p></div></div></div></section>
+<section id="contacts" class="contact"><div class="wrap contact-grid"><div><p class="eyebrow light">05 / GET IN TOUCH</p><h2>Let's build something<br>meaningful<span class="accent">.</span></h2><p>I welcome conversations about engineering, research, collaboration and new opportunities.</p></div><div class="contact-links"><a href="mailto:berassut@gmail.com"><span>Email<br><strong>berassut@gmail.com</strong></span><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/tibarek-berassu-309508222/"><span>Professional network<br><strong>LinkedIn</strong></span><span aria-hidden="true">↗</span></a><a href="https://github.com/tibarekb"><span>Code &amp; projects<br><strong>GitHub</strong></span><span aria-hidden="true">↗</span></a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© Tibarek Berassu</span><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
